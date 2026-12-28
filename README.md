@@ -76,13 +76,13 @@ These metrics are used to analyze OCR performance and identify recognition error
 
 👨‍💻 Developer
 
-Vivek T M
+Vinay kumar reddy T
 
 B.Tech – Artificial Intelligence and Machine Learning
 
 Dayananda Sagar University
 
-GitHub: https://github.com/eng23am0089-cpu
+GitHub: https://github.com/vinay0520
 
 ---
 
